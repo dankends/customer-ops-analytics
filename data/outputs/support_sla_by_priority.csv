@@ -1,0 +1,5 @@
+priority,ticket_count,avg_resolution_hours,avg_csat
+urgent,76,47.34,2.78
+medium,63,49.54,3.12
+high,58,44.63,2.72
+low,54,53.0,3.0

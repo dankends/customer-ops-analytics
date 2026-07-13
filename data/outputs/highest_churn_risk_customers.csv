@@ -1,0 +1,26 @@
+customer_id,customer_name,plan,status,health_score,churn_risk_band,overdue_invoices,urgent_ticket_count,usage_events
+CUST-0118,Customer 0118,professional,trial,58.17,medium,1,2,9
+CUST-0024,Customer 0024,professional,churned,63.0,medium,0,2,9
+CUST-0052,Customer 0052,professional,active,64.62,medium,1,2,26
+CUST-0107,Customer 0107,starter,active,67.0,medium,1,0,8
+CUST-0054,Customer 0054,starter,active,69.17,medium,2,1,26
+CUST-0028,Customer 0028,starter,active,70.0,medium,2,1,17
+CUST-0014,Customer 0014,starter,churned,71.62,medium,1,2,19
+CUST-0032,Customer 0032,starter,churned,71.67,medium,1,2,14
+CUST-0120,Customer 0120,enterprise,trial,71.83,medium,1,2,25
+CUST-0038,Customer 0038,starter,churned,72.08,medium,1,1,11
+CUST-0078,Customer 0078,professional,active,72.25,medium,1,0,17
+CUST-0020,Customer 0020,starter,churned,72.75,medium,1,2,15
+CUST-0113,Customer 0113,professional,trial,72.92,medium,1,1,17
+CUST-0081,Customer 0081,professional,active,75.25,low,0,2,14
+CUST-0099,Customer 0099,starter,trial,75.25,low,1,0,16
+CUST-0001,Customer 0001,starter,active,76.0,low,1,1,10
+CUST-0008,Customer 0008,starter,churned,76.0,low,2,0,27
+CUST-0057,Customer 0057,enterprise,active,76.25,low,1,0,27
+CUST-0062,Customer 0062,starter,active,76.25,low,1,2,18
+CUST-0111,Customer 0111,starter,active,76.25,low,0,2,10
+CUST-0090,Customer 0090,starter,active,76.62,low,1,0,8
+CUST-0036,Customer 0036,enterprise,active,77.21,low,1,1,13
+CUST-0049,Customer 0049,starter,active,77.38,low,1,1,13
+CUST-0059,Customer 0059,enterprise,active,77.83,low,0,2,11
+CUST-0093,Customer 0093,enterprise,churned,78.21,low,1,1,26

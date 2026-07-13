@@ -1,0 +1,13 @@
+# Generated at runtime
+data/database/
+data/processed/
+data/rejected/
+logs/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# OS
+.DS_Store
