@@ -1,6 +1,6 @@
 # Customer Operations Analytics Pipeline
 
-A Python + SQL pipeline that consolidates CRM leads, customer subscriptions, invoices, product usage events, and support tickets into a small analytics warehouse — giving a growing company a repeatable weekly view of revenue, customer health, support workload, and product adoption without manually joining spreadsheets.
+A Python + SQL pipeline that consolidates CRM leads, customer subscriptions, invoices, product usage events, and support tickets into a small analytics warehouse, giving a growing company a repeatable weekly view of revenue, customer health, support workload, and product adoption without manually joining spreadsheets.
 
 Inspired by internal analytics work I did at a previous startup employer. **All data in this repository is synthetic** — it is generated in-code with a fixed random seed (`main.py`) using AI tools, so no real customer, revenue, or support information is present.
 
